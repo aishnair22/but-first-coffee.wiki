@@ -1,0 +1,5 @@
+- Cup display that will fill up with nutritional facts
+- Ingredients display as user hovers over each category
+- Drink list displayed with pictures on side
+- Intro modal about the project
+- Production ReadME
