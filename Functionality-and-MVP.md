@@ -1,4 +1,4 @@
-- Cup display that will fill up with nutritional facts
+- Stacked bar graph with nutritional facts
 - Drink list displayed with pictures on side
 - Intro modal about the project
 - Production ReadME
