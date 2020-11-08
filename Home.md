@@ -1,6 +1,6 @@
 Welcome to the But First Coffee wiki!
 
-[But First Coffee Live](https://github.com/aishnair22/but-first-coffee/wiki)
+[But First Coffee Live](https://aishnair22.github.io/but-first-coffee/)
 
 * [Background and Overview](https://github.com/aishnair22/but-first-coffee/wiki/Background-and-Overview)
 * [Wireframes](https://github.com/aishnair22/but-first-coffee/wiki/Wireframes)
