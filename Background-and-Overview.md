@@ -1,1 +1,1 @@
-Project will display nutritional facts for drinks at Starbucks. It will fill up an empty cup with the nutritional breakdown of each category (fat, carbs, protein, etc)
+Project will display nutritional facts for popular drinks at Starbucks. Users can click on any drinks and the graph render with the nutritional breakdown of each category (fat, carbs, protein, etc).
